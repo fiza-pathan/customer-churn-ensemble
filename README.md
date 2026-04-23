@@ -132,7 +132,7 @@ customer-churn-ensemble/
 git clone https://github.com/fiza-pathan/customer-churn-ensemble.git
 cd customer-churn-ensemble
 pip install -r requirements.txt
-jupyter notebook customer_churn_ensemble_battle.ipynb
+jupyter notebook customer-churn-ensemble-battle.ipynb
 ```
 
 ---
