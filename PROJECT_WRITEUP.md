@@ -31,7 +31,7 @@ The combined output is a ranked retention priority list with financial justifica
 1. Which ensemble algorithm performs best on tabular churn data?
 2. What is the marginal benefit of stacking vs single best model?
 3. What is the ROI of running a retention campaign using this model vs random outreach?
-4. Which features most drive churn — and what does that tell the business?
+4. Which features most drive churn, and what does that tell the business?
 
 ---
 

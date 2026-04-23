@@ -10,16 +10,16 @@
 > **Decision Tree · Random Forest · XGBoost · LightGBM · Stacking Ensemble**  
 > With Customer Lifetime Value segmentation · Retention ROI analysis · SHAP individual explanations
 
-**[View Kaggle Notebook](#)** | **[Portfolio](#)**
+**[View Kaggle Notebook](https://www.kaggle.com/code/fizapathan21/customer-churn-ensemble-battle)** | **[Portfolio](#)**
 
 ## The Problem
 
-Acquiring a new customer costs **5–7x more** than retaining an existing one. Yet most businesses find out a customer has churned only after they have already left, too late to do anything.
+Acquiring a new customer costs **5-7x more** than retaining an existing one. Yet most businesses find out a customer has churned only after they have already left, too late to do anything.
 
 This project solves two connected problems in one pipeline:
 
-**Problem 1 — Churn Prediction:** Which customers are likely to leave in the next 30 days?  
-**Problem 2 — CLV Segmentation:** Among at-risk customers, which ones are worth the most to save?
+**Problem 1 - Churn Prediction:** Which customers are likely to leave in the next 30 days?  
+**Problem 2 - CLV Segmentation:** Among at-risk customers, which ones are worth the most to save?
 
 The output is not a model metric. It is a **ranked retention action list** with ROI justification: _"These customers are about to leave AND they're your highest-value accounts, intervene now, here's why it's worth it financially."_
 
@@ -43,7 +43,7 @@ _Values are representative. Key finding: XGBoost ≈ LightGBM >> Random Forest >
 
 ### 1. Two-problem pipeline
 
-Not just churn prediction — combines churn probability with CLV to build a **ranked, financially-justified retention list**. This is how a real retention team would actually use this model.
+Not just churn prediction, combines churn probability with CLV to build a **ranked, financially-justified retention list**. This is how a real retention team would actually use this model.
 
 ### 2. Retention ROI analysis
 
@@ -67,7 +67,7 @@ Shows how and why stacking works — base learners + meta-learner, cross-validat
 
 - **Contract type is the dominant driver** - month-to-month customers churn at 42% vs 3% for two-year contracts. The most effective retention offer is not a discount, it is a contract upgrade.
 - **High-charge customers churn more** - premium tier has higher churn risk, making it the highest-priority segment.
-- **Tenure is protective** — each additional month of tenure reduces churn probability. Early-tenure intervention (months 1–12) has the highest ROI.
+- **Tenure is protective**, each additional month of tenure reduces churn probability. Early-tenure intervention (months 1-12) has the highest ROI.
 - **Retention campaign ROI using this model: ~400%** vs random outreach at ~60%.
 
 ---
@@ -88,7 +88,7 @@ Shows how and why stacking works — base learners + meta-learner, cross-validat
 
 ```
 customer-churn-ensemble/
-├── customer_churn_ensemble_battle.ipynb
+├── customer-churn-ensemble-battle.ipynb
 ├── outputs/
 │   ├── 01_churn_by_feature.png
 │   ├── 02_numeric_distributions.png
